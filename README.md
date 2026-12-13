@@ -1,4 +1,4 @@
-Gosto de entender a resolução de problemas, não somente os resultado.
+Para mim, método e caminho importam mais que o resultado
 
 - **Qualidade:** validação de entregas web e mobile com testes BDD, funcionais, exploratórios e de regressão
 - **Desenvolvimento:** Java, TypeScript e Python, com desenvolvimento assistido por IA
