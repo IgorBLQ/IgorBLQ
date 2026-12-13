@@ -1,6 +1,6 @@
 # Igor Barros
 
-Sistemas de Informação na UFRPE · Desenvolvedor de Software na QOS Tecnologia (identidade e segurança).
+Sistemas de Informação na UFRPE · Desenvolvedor de Software na área deidentidade e segurança.
 
 Para mim, método e caminho importam mais que o resultado.
 
