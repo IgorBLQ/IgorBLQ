@@ -6,6 +6,7 @@
 
 <p align="center">
   <b>Desenvolvedor de Software · Identidade e Segurança</b><br>
+  LLMs · AI Agents · Requisitos · Negócios<br>
   Qualidade de software · Testes automatizados · Dados<br>
   Bacharelado em Sistemas de Informação @ DEInfo - UFRPE · Recife, Brasil
 </p>
