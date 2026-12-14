@@ -1,8 +1,20 @@
-# Igor Barros
+<h1 align="center">Igor Barros</h1>
 
-Sistemas de Informação na UFRPE · Desenvolvedor de Software na área deidentidade e segurança.
+<p align="center">
+  <img src="assets/bandeira-pe.gif" alt="Bandeira de Pernambuco" height="180">
+</p>
 
-Para mim, método e caminho importam mais que o resultado.
+<p align="center">
+  <b>Desenvolvedor de Software · Identidade e Segurança</b><br>
+  Qualidade de software · Testes automatizados · Dados<br>
+  Bacharelado em Sistemas de Informação @ DEInfo - UFRPE · Recife, Brasil
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/igorqueeiroz/"><img src="https://img.shields.io/badge/LinkedIn-igorqueeiroz-0A66C2" alt="LinkedIn"></a>
+</p>
+
+<p align="center"><i>Para mim, método e caminho importam mais que o resultado.</i></p>
 
 ## Projetos
 
@@ -32,5 +44,3 @@ Para mim, método e caminho importam mais que o resultado.
 ## Extras
 
 Vencedor da Batalha de Inovação 2025 · Monitor na UFRPE por 4 períodos · AWS Cloud Foundations
-
-<a href="https://www.linkedin.com/in/igorqueeiroz/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" height="28"></a>
