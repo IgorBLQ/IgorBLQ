@@ -1,28 +1,30 @@
 <h1 align="center">Igor Barros</h1>
 
+<p align="center"><b>English</b> · <a href="https://github.com/IgorBLQ/IgorBLQ/blob/main/README.pt-BR.md">Português</a> · <a href="https://github.com/IgorBLQ/IgorBLQ/blob/main/README.es.md">Español</a></p>
+
 <p align="center">
-  <img src="assets/bandeira-pe.gif" alt="Bandeira de Pernambuco" height="180">
+  <img src="assets/bandeira-pe.gif" alt="Flag of Pernambuco" height="180">
 </p>
 
 <p align="center">
-  <b>Desenvolvedor de Software · Identidade e Segurança</b><br>
-  LLMs · AI Agents · Requisitos · Negócios<br>
-  Qualidade de software · Testes automatizados · Dados<br>
-  Bacharelado em Sistemas de Informação @ DEInfo - UFRPE · Recife, Brasil
+  <b>Software Developer · Identity &amp; Security</b><br>
+  LLMs · AI Agents · Requirements · Business<br>
+  Software quality · Automated testing · Data<br>
+  B.Sc. in Information Systems @ DEInfo - UFRPE · Recife, Brazil
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/igorqueeiroz/"><img src="https://img.shields.io/badge/LinkedIn-igorqueeiroz-0A66C2" alt="LinkedIn"></a>
 </p>
 
-<p align="center"><i>Para mim, método e caminho importam mais que o resultado.</i></p>
+<p align="center"><i>To me, method and path matter more than the result.</i></p>
 
-## Projetos
+## Projects
 
-- [prf-qa](https://github.com/IgorBLQ/prf-qa): contratos de dados, qualidade e drift nos dados abertos de acidentes da PRF (2017–2026)
-- [forest-fire-cellular-automaton](https://github.com/IgorBLQ/forest-fire-cellular-automaton): autômato celular de propagação de incêndios sob vento e umidade
-- [pisi3-grupo05](https://github.com/IgorBLQ/pisi3-grupo05): clustering e classificação com classes desbalanceadas sobre dados do Yelp
-- [marepe-backend](https://github.com/IgorBLQ/marepe-backend): API do projeto MaréPE
+- [prf-qa](https://github.com/IgorBLQ/prf-qa): data contracts, quality and drift checks on the open accident data of Brazil's Federal Highway Police (PRF), 2017–2026
+- [forest-fire-cellular-automaton](https://github.com/IgorBLQ/forest-fire-cellular-automaton): probabilistic cellular automaton that simulates wildfire spread under wind and humidity
+- [pisi3-grupo05](https://github.com/IgorBLQ/pisi3-grupo05): clustering and imbalanced classification on Yelp data
+- [marepe-backend](https://github.com/IgorBLQ/marepe-backend): API for the MaréPE project
 
 ## Stack
 
@@ -44,4 +46,4 @@
 
 ## Extras
 
-Vencedor da Batalha de Inovação 2025 · Monitor na UFRPE por 4 períodos · AWS Cloud Foundations
+Winner of the Batalha de Inovação 2025 · Teaching assistant at UFRPE for 4 semesters · AWS Cloud Foundations
