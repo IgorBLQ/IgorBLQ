@@ -21,10 +21,42 @@
 
 ## Projects
 
-- [prf-qa](https://github.com/IgorBLQ/prf-qa): data contracts, quality and drift checks on the open accident data of Brazil's Federal Highway Police (PRF), 2017–2026
-- [forest-fire-cellular-automaton](https://github.com/IgorBLQ/forest-fire-cellular-automaton): probabilistic cellular automaton that simulates wildfire spread under wind and humidity
-- [pisi3-grupo05](https://github.com/IgorBLQ/pisi3-grupo05): clustering and imbalanced classification on Yelp data
-- [marepe-backend](https://github.com/IgorBLQ/marepe-backend): API for the MaréPE project
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/prf-qa"><b>prf-qa</b></a><br>
+      Data contracts, quality and drift checks on Brazil's Federal Highway Police (PRF) open accident data<br><br>
+      <img src="https://img.shields.io/badge/done-2ea44f" alt="done">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/forest-fire-cellular-automaton"><b>forest-fire-cellular-automaton</b></a><br>
+      Probabilistic cellular automaton that simulates wildfire spread under wind and humidity<br><br>
+      <img src="https://img.shields.io/badge/done-2ea44f" alt="done">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/seir-rfid-ward"><b>seir-rfid-ward</b></a><br>
+      SEIR influenza model on an RFID contact network of a hospital ward<br><br>
+      <img src="https://img.shields.io/badge/in%20progress-dbab09" alt="in progress">
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/prf-agent"><b>prf-agent</b></a><br>
+      Local LLM agent (Ollama) that answers questions on PRF data by calling prf-qa as tools<br><br>
+      <img src="https://img.shields.io/badge/in%20progress-dbab09" alt="in progress">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/marepe-backend"><b>marepe-backend</b></a><br>
+      API for the MaréPE project<br><br>
+      <img src="https://img.shields.io/badge/done-2ea44f" alt="done">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/pisi3-grupo05"><b>pisi3-grupo05</b></a><br>
+      Clustering and imbalanced classification on Yelp data<br><br>
+      <img src="https://img.shields.io/badge/done-2ea44f" alt="done">
+    </td>
+  </tr>
+</table>
 
 ## Stack
 

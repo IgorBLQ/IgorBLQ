@@ -21,10 +21,42 @@
 
 ## Projetos
 
-- [prf-qa](https://github.com/IgorBLQ/prf-qa): contratos de dados, qualidade e drift nos dados abertos de acidentes da PRF (2017–2026)
-- [forest-fire-cellular-automaton](https://github.com/IgorBLQ/forest-fire-cellular-automaton): autômato celular de propagação de incêndios sob vento e umidade
-- [pisi3-grupo05](https://github.com/IgorBLQ/pisi3-grupo05): clustering e classificação com classes desbalanceadas sobre dados do Yelp
-- [marepe-backend](https://github.com/IgorBLQ/marepe-backend): API do projeto MaréPE
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/prf-qa"><b>prf-qa</b></a><br>
+      Contratos de dados, qualidade e drift nos dados abertos de acidentes da PRF<br><br>
+      <img src="https://img.shields.io/badge/conclu%C3%ADdo-2ea44f" alt="concluído">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/forest-fire-cellular-automaton"><b>forest-fire-cellular-automaton</b></a><br>
+      Autômato celular probabilístico de propagação de incêndios sob vento e umidade<br><br>
+      <img src="https://img.shields.io/badge/conclu%C3%ADdo-2ea44f" alt="concluído">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/seir-rfid-ward"><b>seir-rfid-ward</b></a><br>
+      Modelo SEIR de influenza na rede de contatos RFID de uma enfermaria<br><br>
+      <img src="https://img.shields.io/badge/em%20andamento-dbab09" alt="em andamento">
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/prf-agent"><b>prf-agent</b></a><br>
+      Agente com LLM local (Ollama) que responde sobre os dados da PRF chamando o prf-qa como ferramenta<br><br>
+      <img src="https://img.shields.io/badge/em%20andamento-dbab09" alt="em andamento">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/marepe-backend"><b>marepe-backend</b></a><br>
+      API do projeto MaréPE<br><br>
+      <img src="https://img.shields.io/badge/conclu%C3%ADdo-2ea44f" alt="concluído">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/pisi3-grupo05"><b>pisi3-grupo05</b></a><br>
+      Clustering e classificação com classes desbalanceadas sobre dados do Yelp<br><br>
+      <img src="https://img.shields.io/badge/conclu%C3%ADdo-2ea44f" alt="concluído">
+    </td>
+  </tr>
+</table>
 
 ## Stack
 

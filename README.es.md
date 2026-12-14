@@ -21,10 +21,42 @@
 
 ## Proyectos
 
-- [prf-qa](https://github.com/IgorBLQ/prf-qa): contratos de datos, calidad y drift en los datos abiertos de accidentes de la Policía Federal de Carreteras de Brasil (PRF), 2017–2026
-- [forest-fire-cellular-automaton](https://github.com/IgorBLQ/forest-fire-cellular-automaton): autómata celular probabilístico de propagación de incendios forestales bajo viento y humedad
-- [pisi3-grupo05](https://github.com/IgorBLQ/pisi3-grupo05): clustering y clasificación con clases desbalanceadas sobre datos de Yelp
-- [marepe-backend](https://github.com/IgorBLQ/marepe-backend): API del proyecto MaréPE
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/prf-qa"><b>prf-qa</b></a><br>
+      Contratos de datos, calidad y drift en los datos abiertos de accidentes de la PRF de Brasil<br><br>
+      <img src="https://img.shields.io/badge/terminado-2ea44f" alt="terminado">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/forest-fire-cellular-automaton"><b>forest-fire-cellular-automaton</b></a><br>
+      Autómata celular probabilístico de propagación de incendios bajo viento y humedad<br><br>
+      <img src="https://img.shields.io/badge/terminado-2ea44f" alt="terminado">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/seir-rfid-ward"><b>seir-rfid-ward</b></a><br>
+      Modelo SEIR de influenza en la red de contactos RFID de una sala hospitalaria<br><br>
+      <img src="https://img.shields.io/badge/en%20curso-dbab09" alt="en curso">
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/prf-agent"><b>prf-agent</b></a><br>
+      Agente con LLM local (Ollama) que responde sobre los datos de la PRF usando prf-qa como herramienta<br><br>
+      <img src="https://img.shields.io/badge/en%20curso-dbab09" alt="en curso">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/marepe-backend"><b>marepe-backend</b></a><br>
+      API del proyecto MaréPE<br><br>
+      <img src="https://img.shields.io/badge/terminado-2ea44f" alt="terminado">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/IgorBLQ/pisi3-grupo05"><b>pisi3-grupo05</b></a><br>
+      Clustering y clasificación con clases desbalanceadas sobre datos de Yelp<br><br>
+      <img src="https://img.shields.io/badge/terminado-2ea44f" alt="terminado">
+    </td>
+  </tr>
+</table>
 
 ## Stack
 
